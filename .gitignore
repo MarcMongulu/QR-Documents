@@ -1,0 +1,43 @@
+
+# Secrets et configuration privée
+backend/config/hosting.php
+backend/test_db.php
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Données et sauvegardes
+*.sql
+!database/schema.sql
+private_storage/
+
+# Fichiers lourds ou générés
+web/download/
+*.apk
+*.zip
+*.rar
+*.7z
+
+# Flutter / Dart
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+
+# Dépendances générées
+**/node_modules/
+**/vendor/
+
+# IDE et système
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
