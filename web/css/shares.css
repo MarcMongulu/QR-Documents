@@ -1,0 +1,20 @@
+.filters { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:20px; padding:16px; background:#fff; border:1px solid #E9E3DA; border-radius:12px; }
+.filters input, .filters select, .share-card input { padding:11px; border:1px solid #E9E3DA; border-radius:8px; font:inherit; background:#F7F5F0; color:#312023; }
+.filters input { flex:1; min-width:180px; }
+.pages { display:flex; flex-wrap:wrap; gap:6px; margin-top:18px; }
+.pages a { padding:8px 13px; border:1px solid #E9E3DA; border-radius:8px; color:#312023; text-decoration:none; }
+.pages a.current { background:#312023; color:#E2DCCE; }
+.share-card { display:flex; flex-direction:column; gap:12px; padding:18px; margin-bottom:12px; background:#fff; border:1px solid #E9E3DA; border-radius:12px; }
+.share-info strong, .share-info small { display:block; overflow-wrap:anywhere; }
+.share-info small { color:#898078; margin-top:4px; }
+.share-card summary { cursor:pointer; color:#FF2A00; font-weight:700; }
+.share-card canvas { display:block; width:220px; max-width:100%; margin:12px 0; border:1px solid #E9E3DA; }
+.share-card input { width:100%; box-sizing:border-box; margin-top:10px; }
+body.public { margin:0; padding:24px 14px; background:#F7F5F0; color:#312023; font-family:'DM Sans',Manrope,sans-serif; }
+.public main { max-width:760px; margin:auto; padding:28px 20px; background:#fff; border:1px solid #E9E3DA; border-radius:14px; }
+.public h1 { font-size:22px; overflow-wrap:anywhere; }
+.public-brand { font-weight:800; border-bottom:3px solid #FF2A00; display:inline-block; }
+.public-button { display:inline-block; padding:12px 20px; background:#312023; color:#E2DCCE; border-radius:8px; text-decoration:none; }
+.public-link { margin-left:14px; color:#FF2A00; }
+.public iframe { width:100%; height:70vh; margin-top:20px; border:1px solid #E9E3DA; }
+.public img { max-width:100%; margin-top:20px; }

@@ -1,0 +1,95 @@
+
+.trash-warning {
+    padding: 18px 20px;
+    background: #E2DCCE;
+    border-left: 4px solid #FF2A00;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.trash-warning strong {
+    color: #312023;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.trash-warning p {
+    color: #312023;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.trash-item {
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.trash-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.trash-actions form {
+    margin: 0;
+}
+
+.trash-actions button,
+.empty-trash-button {
+    border-radius: 8px;
+    padding: 10px 13px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+    font-family: inherit;
+}
+
+.restore-button {
+    background: #312023;
+    color: #E2DCCE;
+    border: 1px solid #312023;
+}
+
+.restore-button:hover {
+    background: #FF2A00;
+    border-color: #FF2A00;
+}
+
+.permanent-delete-button,
+.empty-trash-button {
+    background: #E2DCCE;
+    color: #FF2A00;
+    border: 1px solid #FF2A00;
+}
+
+.permanent-delete-button:hover,
+.empty-trash-button:hover {
+    background: #FF2A00;
+    color: #E2DCCE;
+}
+
+@media (max-width: 700px) {
+
+    .trash-actions {
+        width: 100%;
+        margin: 10px 0 0;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .trash-actions form {
+        width: 100%;
+    }
+
+    .trash-actions button {
+        width: 100%;
+    }
+
+    .empty-trash-button {
+        width: 100%;
+    }
+
+}
